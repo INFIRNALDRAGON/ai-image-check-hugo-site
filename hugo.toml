@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "AI Image Check"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Drop an image into the detector and get a quick read."
